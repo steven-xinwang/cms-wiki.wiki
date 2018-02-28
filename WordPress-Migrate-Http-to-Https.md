@@ -32,6 +32,12 @@ or
 [Search and Replace script](https://interconnectit.com/products/search-and-replace-for-wordpress-databases/)
 can help with that.
 
+Using the metrix
+
+`http://` to `https://`
+
+`http://www` to `https://`
+
 If you have links to external resources and assets in your theme templates and function files with absolute HTTP links, it’s important to correct these, too. Things to consider:
 
 * Images, videos, audio hosted on your site
