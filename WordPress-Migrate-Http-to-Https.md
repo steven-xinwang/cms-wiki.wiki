@@ -69,3 +69,8 @@ After that, crawl your site with a tool like [SSL Check](https://www.jitbit.com/
 **Make the switch in your analytics** — If your analytics need a default URL, make sure to upgrade it with the new prefix. For Google Analytics, you find the option under Admin > Property Settings > Default URL. Also, note down when you made the switch to HTTPS to understand traffic changes.
 
 **Preserve social share counts** — If you show social share counters on your site, you might have to make some changes in order to keep them up to date. Check this guide for details. Don’t forget to update the links to your site in your social profiles! And do the same in your email templates.
+
+## Reference
+
+https://websitesetup.org/http-to-https-wordpress/
+https://wordpress.stackexchange.com/questions/170165/wordpress-wp-admin-https-redirect-loop
