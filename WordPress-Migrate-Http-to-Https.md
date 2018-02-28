@@ -91,3 +91,5 @@ After that, crawl your site with a tool like [SSL Check](https://www.jitbit.com/
 https://websitesetup.org/http-to-https-wordpress/
 
 https://wordpress.stackexchange.com/questions/170165/wordpress-wp-admin-https-redirect-loop
+
+https://stackoverflow.com/questions/18328601/redirect-loop-while-redirecting-all-http-requests-to-https-using-htaccess/
