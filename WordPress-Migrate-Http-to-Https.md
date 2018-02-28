@@ -58,6 +58,16 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>
 ```
 
+To fix the redirection loop which applying the wildcast http to https redrection,
+replace the code above with the following code.
+```
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule .* https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+```
+
 ## Test and Go Live
 
 Ok, now that we are done with the main steps, it’s time to test if everything works correctly. For that, head on over to [SSL Test](https://www.ssllabs.com/ssltest/). Here, input your domain name and click Submit. This will give you an overall score of how well you implemented SSL on your site and details to find out potential issues in order to fix them.
