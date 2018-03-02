@@ -53,13 +53,23 @@ If possible, change your links to `//` instead of `https://`. They will then cre
 ```
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# http www to https non www
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [L,NE,R=301]
 </IfModule>
 ```
-
+```
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# http non www to https www
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^(.*)$ http://www.domain.com/$1 [L,R=301]
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://www.domain.com/$1 [L,R=301] 
+</IfModule>
+```
 To fix the redirection loop which applying the wildcast http to https redrection,
 replace the code above with the following code.
 ```
